@@ -528,6 +528,7 @@ const WORKS = [
 
     // [CERTO] Rai News · TGR Basilicata, 11/11/2026: servizio di 1'44" sull'anteprima al Matera Film Festival (la pagina non nomina la musica)
     vicende: [
+      { data: "2026-12-01", tipo: "proiezione", cosa: "In programma alla 46ª edizione dello Sport Film Festival – Paladino d'Oro (Palermo, 1-7 dicembre), sezione Sport & Disability, tra i lungometraggi", testata: "Sport Film Festival", url: "https://www.sportfilmfestival.it/unaltra-vita/" },
       { data: "2026-11-11", tipo: "stampa", cosa: "Il servizio del TGR Basilicata sull'anteprima del documentario al Matera Film Festival: «a Matera l'anteprima del documentario sul pesista Donato Telesca»", testata: "Rai News · TGR Basilicata", url: "https://www.rainews.it/tgr/basilicata/video/2026/11/un-altra-vita-matera-film-festival-matera-donato-telesca-documentario--bd0b3da2-7018-45aa-8c65-372c0f2e89a8.html" },
     ],
 
