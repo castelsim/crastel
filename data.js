@@ -410,6 +410,7 @@ const WORKS = [
     ],
 
     vicende: [
+      { data: "2026-10-05", tipo: "stampa", cosa: "Il Giornale Trentino annuncia la proiezione alla sede SAT di Rovereto", testata: "Giornale Trentino", url: "https://www.giornaletrentino.it/montagna/il-mistero-del-phandambiri-a-rovereto-il-film-sulla-spedizione-alpinistica-in-africa-1.4454729" },
       { data: "2026-10-07", tipo: "proiezione", cosa: "Proiezione alla sede SAT di Rovereto, presentata dall'alpinista Maurizio Giordani", testata: "SAT Rovereto", url: "https://www.satrovereto.it/?p=3926" },
       { data: "2026-08-25", tipo: "disco", cosa: "Esce la colonna sonora, dodici brani" },
       { data: "2026-08-06", tipo: "stampa", cosa: "Radio Più ospita Manrico Dell'Agnola il giorno della proiezione di Alleghe", testata: "Radio Più", url: "https://www.radiopiu.net/wordpress/stasera-manrico-dellagnola/" },
