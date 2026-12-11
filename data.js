@@ -525,7 +525,11 @@ const WORKS = [
       embedUrl: "https://player.vimeo.com/video/1238115147",
       label: "Guarda il trailer",
     },
-    soundtrack: {},
+    soundtrack: {
+      spotify: "https://open.spotify.com/album/3pMdZaC13RZW23mrMRMZfd",
+      tracks: 10,
+      released: "2026",
+    },
 
     // [CERTO] Rai News · TGR Basilicata, 11/11/2026: servizio di 1'44" sull'anteprima al Matera Film Festival (la pagina non nomina la musica)
     vicende: [
